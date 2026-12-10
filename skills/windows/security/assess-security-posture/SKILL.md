@@ -18,6 +18,9 @@ Inspect supported native status for:
 - Firewall profiles/rules in the actual network context, management ownership,
   encryption coverage/protection state, Secure Boot and TPM where applicable.
 
+For a named advisory, use its bounded check:
+[NemesIIS, CVE-2026-142748](nemesiis-cve-2026-142748.md) for IIS servers with ASP.NET.
+
 Separate observed compliant, noncompliant and unknown/unavailable results.
 Unsupported cmdlets, permission denial and stale inventory do not prove disabled
 protection. A generic score is not policy, and a healthy posture check does not
