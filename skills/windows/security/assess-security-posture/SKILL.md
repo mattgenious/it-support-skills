@@ -19,7 +19,8 @@ Inspect supported native status for:
   encryption coverage/protection state, Secure Boot and TPM where applicable.
 
 For a named advisory, use its bounded check:
-[NemesIIS, CVE-2026-142748](nemesiis-cve-2026-142748.md) for IIS servers with ASP.NET.
+[IIS and classic ASP.NET exposure and patch verification](nemesiis-cve-2026-142748.md)
+for CVE-2026-142748 (NemesIIS) and CVE-2026-105519.
 
 Separate observed compliant, noncompliant and unknown/unavailable results.
 Unsupported cmdlets, permission denial and stale inventory do not prove disabled
