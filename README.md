@@ -20,7 +20,7 @@ retains its own consequential safety and evidence limits.
 
 The `it-support` plugin contains 28 tasks and 3 routers. Canonical skills live in
 `skills/`; `plugins/it-support/skills/` is generated flat discovery output, not a
-second authoring surface. Skill names and canonical paths are stable in 0.4.1.
+second authoring surface. Skill names and canonical paths are stable in 0.4.2.
 
 For Claude Code or GitHub Copilot CLI, register this repository as a marketplace
 and install `it-support@it-support-skills` with the client's native `plugin`
